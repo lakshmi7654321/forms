@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<head>
+    <title>flex</title>
+</head>
+<body>
+    <style>
+      
+        .grid-container{
+            display: grid;
+            grid-template-columns: auto auto;
+            column-gap: 50px;
+            justify-content: auto;
+            font-size: 30px;
+
+        }
+        .grid-container>div{
+            background-color: bisque;
+        }
+        .item1{
+            row-gap: 50px;
+        }
+        .item2{
+            grid-row:2/span3;
+
+        }
+        .item3{
+             gap 60px 50px;
+        }
+        .item4{
+            grid-row:4/span 5;
+        }
+
+
+    </style>
+
+<div class="grid-container">
+<div class="item1"><img src="./bright.jpeg"></div>
+<div class="item2"><img src="./sun.jpeg"></div>
+<div class="item3"><img src="./view.jpeg"></div>
+<div class="item4">4</div>
+<div class="item5">5</div>
+</div>
+
+</body>

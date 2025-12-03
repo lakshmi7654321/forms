@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registeration Form</title>
+        <link rel="stylesheet"type="text/css" href="style.css">
+    </head>
+    <body>
+        <div class="Registeration-form">
+            <h2>REGISTER FORM</h2>
+            <form action="#" method="post">
+                <label for="fullname">FULL NAME:</label><br><br>
+                <input type="text" name="fullname" placeholder="fullname"><br><br>
+                <label for="username">USERNAME:</label><br><br>
+                <input type="text" name="username" placeholder="username"><br><br>
+                <label for="email">EMAIL:</label><br><br>
+                <input type="text"name="email" placeholder="email"><br><br>
+                <label for="password">PASSWORD:</label><br><br>
+                <input type="text"name="password" placeholder="password"><br><br>
+                <!-- <button type="submit">Register</button> -->
+                 <a href="/forms/res.html" >Submit</a>
+
+            </form>
+        </div>
+    
+
+    </body>
+</html>
+<h1>guess the number</h1>
+<input id="guess number">
+<button>click</button>
+<p id="result">you are right/wrong</p>
+var guessnumber=document.getElementById("guess number")
+var result=document.getElementById("result")
+var randomnumber=Math.floor(Math.random()*10)+1
+function check(){
+    var enterednumber=guessnumber.value
+    if(randomnumber==enterednumber){
+        console.log("you are right")
+    }
+    else{
+        console.log("you are wrong")
+    }
+}
+check()

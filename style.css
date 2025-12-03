@@ -1,0 +1,114 @@
+*{
+    padding:0;
+    margin:0;
+    font-family:sans-serif;
+    box-sizing: border-box;
+}     
+body{
+    background:url(/form\ image.jpeg)no-repeat;
+    background-size:cover;
+    color:rgb(19, 158, 163)
+}
+.Registeration-form{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:500px;
+    border: radius 12px;; 
+    padding: 20px;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background: #f9f9f9;
+    font-weight: bold;
+
+}
+
+
+
+.Registeration-form h2{
+    font-size:50px;
+    text-align:center;
+    text-transform:uppercase;
+    margin:40px 0;
+}
+.Registeration-form p{
+    font-size:20px;
+    margin:15px 0;
+}
+.Registeration-form input{
+    font-size:25px;
+    padding:15px 10px;
+    width: 100%;
+    border:0;
+    border-radius:5px;
+    outline:none;
+    color: bold black;
+}
+.Registeration-form button{
+    font-size:18px;
+    font-weight:bold;
+    margin: 20px;
+    padding: 20px;;
+    width:50%;
+    border:0;
+    border-radius: 5px;
+    background-color:white;
+
+}
+.Registeration-form button:hover{
+    color:red;
+}
+
+/* ====== Hero Section ====== */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  text-align: center;
+  padding: 60;
+  margin-top:0;
+}
+.img{
+  width: 5px;
+  height:10px;
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* two columns */
+    align-items: center;
+    gap: 0px;
+    background-color: rgb(135, 19, 35);
+    background:url('./hero.jpeg');
+   
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color:#f9f9f9
+}
+
+.hero button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  background: red;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.hero button:hover {
+  background: green;
+}
+
